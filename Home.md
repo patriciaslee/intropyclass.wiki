@@ -1,0 +1,2 @@
+Welcome to the intropyclass wiki!
+We can lay out the roadmap of this project, show the current status, and document software better, together.  Feel free to add some comments that may help your fellow students.
